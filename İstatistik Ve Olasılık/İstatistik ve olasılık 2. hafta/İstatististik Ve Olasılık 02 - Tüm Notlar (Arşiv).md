@@ -1,4 +1,4 @@
-# İstatistik ve Olasılık 02
+	# İstatistik ve Olasılık 02
 
 Büyük boyutlu veri setlerinde her bir veriyi teker teker listelemek yerine frekans tabloları oluşturmak daha mantıklıdır.
 

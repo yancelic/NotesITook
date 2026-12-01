@@ -1,4 +1,50 @@
-# Sınav çıkmışları ASLA GitHub'a gitmemelidir
+# ============================================================
+# Sadece NotesITook ders notlari repoya gitmelidir.
+# Cikmislar, PDF'ler, arsivler, kopya materyalleri ve
+# ders disi kisisel/is notlari KESINLIKLE dislanir.
+# ============================================================
+
+# 1. Sinav cikmislari ve analiz/kopya materyalleri
 ÇIKMIŞLAR/
-[Çç][Iıİi][Kk][Mm][Iıİi][Şş][Ll][Aa][Rr]/
+**/Çıkmışlar/
+**/çıkmışlar/
+**/cikmislar/
 *ÇIKMIŞLAR*
+*Çıkmışlar*
+*Cikmis*
+*cikmis*
+*çıkacak*
+*sınavın*
+*Kopya_Kagidi*
+Elektrik Devre Elemanları/yap_pdf.py
+Elektrik Devre Elemanları/Vize_Hazirlik_Veri_Seti.md
+Elektrik Devre Elemanları/Vize_Veri_Seti_DUZELTMELER.md
+Elektrik Devre Elemanları/Slaytlar/
+Elektrik Devre Elemanları/img/
+Sayısal yöntemler/vize_hazirlik.md
+İstatistik Ve Olasılık/VIZE_CALISMA_TAKIP_VE_OZET.md
+
+# 2. PDF'ler, arsivler, sunumlar ve ders disi dosyalar
+*.pdf
+*.zip
+*.rar
+*.tar
+*.7z
+*.ppt
+*.pptx
+*.doc
+*.docx
+
+# 3. NotesITook harici klasorler ve kisisel/is dosyalari
+MAŞŞALLAH/
+DİVİZYON TRİBE ORGANİZASYON GÖREV VB.md
+Tech Lead toplantı bişesiler.md
+IMG_20261112_141748.jpg
+
+# 4. Sistem, gecici ve ic ice kopya klasorler
+.DS_Store
+__MACOSX/
+Thumbs.db
+.obsidian/workspace.json
+*/.agents/
+*/*/.agents/
